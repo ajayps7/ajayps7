@@ -1,4 +1,4 @@
-# Hi, I'm Ajay Pratap Singh 👋
+# Hi, I'm Ajay 👋
 ### Data Engineer | Distributed Systems & Data Architecture
 
 I am a Data Engineer with experience in delivering scalable data and analytics solutions across consulting and product environments.
