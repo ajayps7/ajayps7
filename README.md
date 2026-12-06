@@ -8,7 +8,7 @@ I am a Data Engineer with experience in delivering scalable data and analytics s
 ### 🚀 Technical Leadership & Impact
 - **Architecting at Scale:** Managing the end-to-end engineering for a large US Bank, handling daily ingestion of 500GB+ (POS, item, and competitor data).
 - **Real-Time Data Streaming:** Designing and implementing scalable stream data pipelines using Kafka and Databricks to process daily data for downstream systems.
-- **Financial Stewardship:** Directly responsible for platform cost improvements and project budgeting; achieved $70K in savings for the 2026-27 cycle through optimization initiatives.
+- **Financial Stewardship:** Directly responsible for platform cost improvements and project budgeting.
 - **Team Leadership:** Leading a team of 2 analysts to facilitate solution delivery, focusing on technical workstreams, mentorship, and career growth.
 - **Stakeholder Impact:** Reporting directly to CxO-level client stakeholders and McKinsey partners to translate complex data into actionable pricing strategies.
 
